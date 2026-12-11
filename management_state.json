@@ -1,0 +1,39 @@
+{
+ "chats": {
+  "-1003418526992": {
+   "rules": "",
+   "welcome": {
+    "enabled": true,
+    "text": ""
+   },
+   "goodbye": {
+    "enabled": true,
+    "text": ""
+   },
+   "notes": {},
+   "filters": {},
+   "locks": {},
+   "flood": {
+    "limit": 0,
+    "mode": "mute"
+   },
+   "blacklist": {
+    "words": [],
+    "mode": "delete"
+   },
+   "warn_limit": 3,
+   "warn_mode": "ban",
+   "warns": {},
+   "approved": [],
+   "captcha": {
+    "enabled": false,
+    "kick_time": 8640000
+   },
+   "report": true,
+   "log_channel": null,
+   "fed_id": null
+  }
+ },
+ "feds": {},
+ "afk": {}
+}

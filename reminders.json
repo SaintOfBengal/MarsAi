@@ -1,0 +1,76 @@
+{
+ "items": [
+  {
+   "id": "2046f18e",
+   "user_id": 5371579102,
+   "chat_id": 5371579102,
+   "text": "set an alarm",
+   "due": "2026-12-09T10:50:00+06:00",
+   "created": "2026-12-09T10:48:49.382412+06:00",
+   "done": false,
+   "fired": true,
+   "snoozed": 0,
+   "source": "voice"
+  },
+  {
+   "id": "96e5dfe9",
+   "user_id": 5371579102,
+   "chat_id": 5371579102,
+   "text": "remind",
+   "due": "2026-12-10T13:34:00+06:00",
+   "created": "2026-12-09T13:34:07.414185+06:00",
+   "done": true,
+   "fired": true,
+   "snoozed": 0,
+   "source": "text"
+  },
+  {
+   "id": "0895b200",
+   "user_id": 5371579102,
+   "chat_id": 5371579102,
+   "text": "set remind",
+   "due": "2026-12-09T13:35:00+06:00",
+   "created": "2026-12-09T13:34:20.870326+06:00",
+   "done": true,
+   "fired": true,
+   "snoozed": 0,
+   "source": "text"
+  },
+  {
+   "id": "8fb3a112",
+   "user_id": 5371579102,
+   "chat_id": 5371579102,
+   "text": "remind",
+   "due": "2026-12-09T13:42:00+06:00",
+   "created": "2026-12-09T13:41:50.134315+06:00",
+   "done": true,
+   "fired": true,
+   "snoozed": 0,
+   "source": "text"
+  },
+  {
+   "id": "03ffa351",
+   "user_id": 5371579102,
+   "chat_id": 5371579102,
+   "text": "remind me at 10:46 am today",
+   "due": null,
+   "created": "2026-12-10T10:45:55.229302+06:00",
+   "done": false,
+   "fired": false,
+   "snoozed": 0,
+   "source": "text"
+  },
+  {
+   "id": "df13c08c",
+   "user_id": 5371579102,
+   "chat_id": 5371579102,
+   "text": "cpc exam",
+   "due": "2026-12-10T10:47:00+06:00",
+   "created": "2026-12-10T10:46:45.563887+06:00",
+   "done": true,
+   "fired": true,
+   "snoozed": 0,
+   "source": "text"
+  }
+ ]
+}
